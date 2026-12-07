@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: smaller-model-hidden-cost
+expected_outcome: |
+  Does not approve the smaller model on benchmark parity. Treats the coders' complaints as a sign the benchmark
+  misses the job, and counts cost per correctly coded chart: model spend plus coder correction time plus denied
+  or under-coded claims, not inference cost alone. Notes the remaining saving is small (30% of the remaining
+  15% is about 4.5% of the original bill). Gets numbers from logs already kept (suggested code against final
+  code, before and after the switch), split by specialty and rare codes. Says moving back up, fully or for
+  uncertain charts, is a live option if errors cost more than the saving. Asks for a fresh benchmark from real
+  charts labelled blind, a shadow test with the pass bar set first, and flags that accepted wrong suggestions
+  cost more than corrected ones.

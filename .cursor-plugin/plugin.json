@@ -1,0 +1,9 @@
+{
+  "name": "right-size-intelligence",
+  "version": "0.1.0",
+  "description": "Decide how much model a task is worth: which model, effort level, router, fine-tune or no model at all, judged by measured cost per good outcome on your own cases.",
+  "author": {"name": "salismt"},
+  "repository": "https://github.com/salismt/right-size-intelligence",
+  "keywords": ["model-selection", "llm-cost", "evals", "routing", "agents"],
+  "license": "MIT"
+}

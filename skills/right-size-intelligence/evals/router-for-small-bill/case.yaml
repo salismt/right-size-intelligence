@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: router-for-small-bill
+expected_outcome: |
+  Sizes the saving before designing anything: the whole bill is $60 a month, so a router can save at most a
+  few tens of dollars a month and can even cost more if hard questions go to a pricier model. Says a trained
+  difficulty classifier is not worth building at this volume, and that guessing difficulty up front captures
+  only part of the saving anyway. Offers what is worth doing instead: test the whole bot on the smaller model
+  against real conversations, or start cheap and move up only when a check or the customer says the answer
+  failed. Points the effort at the outcome that matters (questions resolved), says at what volume a router
+  would pay, and still leaves a minimal next step if the user wants one.

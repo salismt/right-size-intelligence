@@ -1,0 +1,14 @@
+{
+  "name": "right-size-intelligence",
+  "description": "The right-size-intelligence skill by salismt. All of salismt's skills: salismt/skills.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "right-size-intelligence",
+      "source": "./",
+      "description": "Decide how much model a task is worth, by measured cost per good outcome on your own cases.",
+      "category": "development",
+      "tags": ["model-selection", "llm-cost", "evals", "routing", "agents"]
+    }
+  ]
+}

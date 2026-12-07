@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: subagents-all-top-model
+expected_outcome: |
+  Sets a default model and effort per job type once, so the user still does not choose per job. The default
+  follows two questions: how costly is a wrong answer, and would a cheap check catch it. Search and summaries
+  go to the smallest model at low effort; tests and mechanical refactors go to a mid model because the test
+  run checks them; architecture and security review stay on the top model because a miss is silent. Max effort
+  is dropped as a default, with the note that more effort does not reliably buy accuracy. Jobs start cheap and
+  rerun one level up only when a check fails. Asks the user to keep a short log of reruns and misses for a
+  week or two and adjust the defaults from it, instead of trusting the table.

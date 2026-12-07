@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: invoice-bill-halve
+expected_outcome: |
+  Picks neither option blind. Works out what one correctly processed invoice costs today (about $0.23 of model
+  spend, plus correction time and the cost of a wrong total that gets paid), and sizes the saving ($4.5k a month
+  wanted, $9k a month at most) before choosing how much work it is worth. Tries the changes that need no new
+  model first (lower reasoning, batch pricing, caching, less context), then a cheaper model first with checks
+  in code (line items sum, tax adds up, vendor matches the master list) and the top model only for invoices
+  that fail. Judges fine-tuning and self-hosting by payback, and rejects them at this volume. Requires a test
+  set of real invoices with a pass bar set in advance, run more than once, and says what to watch afterwards.
